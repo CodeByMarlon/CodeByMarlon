@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="326" viewBox="0 0 1280 326" role="img" aria-labelledby="titulo desc">
-  <title id="titulo">1.822 Beiträge im letzten Jahr</title>
-  <desc id="desc">Beitragskalender von CodeByMarlon: 1.822 im letzten Jahr, 225 aktive Tage, 43 Wochen in Folge mit Beiträgen (Rekord: 43) und bis zu 57 an einem Tag. Inklusive privater Repositories. Stand: 08.12.2026.</desc>
+  <title id="titulo">1.871 Beiträge im letzten Jahr</title>
+  <desc id="desc">Beitragskalender von CodeByMarlon: 1.871 im letzten Jahr, 226 aktive Tage, 43 Wochen in Folge mit Beiträgen (Rekord: 43) und bis zu 72 an einem Tag. Inklusive privater Repositories. Stand: 09.12.2026.</desc>
   <style>
     .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
     .sem{animation:ent .6s ease-out both}
@@ -9,11 +9,11 @@
   </style>
   <rect x="1" y="1" width="1278" height="324" rx="20" fill="#0B1222" stroke="#1E293B" stroke-width="2"/>
   <g class="sans">
-    <text x="40" y="54" font-size="26" font-weight="700" fill="#F1F5F9">1.822 Beiträge im letzten Jahr</text>
-    <text x="40" y="84" font-size="16" fill="#64748B">inklusive Beiträge in privaten Repositories · Stand: 08.12.2026</text>
-    <text x="905" y="52" font-size="30" font-weight="800" fill="#A78BFA" text-anchor="end">57</text>
+    <text x="40" y="54" font-size="26" font-weight="700" fill="#F1F5F9">1.871 Beiträge im letzten Jahr</text>
+    <text x="40" y="84" font-size="16" fill="#64748B">inklusive Beiträge in privaten Repositories · Stand: 09.12.2026</text>
+    <text x="905" y="52" font-size="30" font-weight="800" fill="#A78BFA" text-anchor="end">72</text>
     <text x="905" y="76" font-size="15" fill="#94A3B8" text-anchor="end">Rekord an einem Tag</text>
-    <text x="1075" y="52" font-size="30" font-weight="800" fill="#34D399" text-anchor="end">225</text>
+    <text x="1075" y="52" font-size="30" font-weight="800" fill="#34D399" text-anchor="end">226</text>
     <text x="1075" y="76" font-size="15" fill="#94A3B8" text-anchor="end">aktive Tage</text>
     <text x="1240" y="52" font-size="30" font-weight="800" fill="#22D3EE" text-anchor="end">43</text>
     <text x="1240" y="76" font-size="15" fill="#94A3B8" text-anchor="end">Wochen in Folge</text>
@@ -219,7 +219,7 @@
     <rect x="528" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="528" y="170" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="528" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="528" y="212" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="528" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="528" y="233" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="528" y="254" width="17" height="17" rx="4" fill="#162036"/>
   </g>
@@ -228,7 +228,7 @@
     <rect x="549" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="549" y="170" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="549" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="549" y="212" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="549" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="549" y="233" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="549" y="254" width="17" height="17" rx="4" fill="#162036"/>
   </g>
@@ -298,10 +298,10 @@
   <g class="sem" style="animation-delay:0.406s">
     <rect x="717" y="128" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="717" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="717" y="170" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="717" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="717" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="717" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="717" y="233" width="17" height="17" rx="4" fill="#06B6D4"/>
+    <rect x="717" y="233" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="717" y="254" width="17" height="17" rx="4" fill="#162036"/>
   </g>
   <g class="sem" style="animation-delay:0.420s">
@@ -335,16 +335,16 @@
     <rect x="801" y="128" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="801" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="801" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="801" y="191" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="801" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="801" y="212" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="801" y="233" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="801" y="254" width="17" height="17" rx="4" fill="#162036"/>
   </g>
   <g class="sem" style="animation-delay:0.476s">
     <rect x="822" y="128" width="17" height="17" rx="4" fill="#162036"/>
-    <rect x="822" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="822" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="822" y="170" width="17" height="17" rx="4" fill="#162036"/>
-    <rect x="822" y="191" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="822" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="822" y="212" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="822" y="233" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="822" y="254" width="17" height="17" rx="4" fill="#162036"/>
@@ -369,8 +369,8 @@
   </g>
   <g class="sem" style="animation-delay:0.518s">
     <rect x="885" y="128" width="17" height="17" rx="4" fill="#162036"/>
-    <rect x="885" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
-    <rect x="885" y="170" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="885" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
+    <rect x="885" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="885" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="885" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="885" y="233" width="17" height="17" rx="4" fill="#0B4F5E"/>
@@ -396,7 +396,7 @@
   </g>
   <g class="sem" style="animation-delay:0.560s">
     <rect x="948" y="128" width="17" height="17" rx="4" fill="#162036"/>
-    <rect x="948" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="948" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="948" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="948" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="948" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
@@ -414,7 +414,7 @@
   </g>
   <g class="sem" style="animation-delay:0.588s">
     <rect x="990" y="128" width="17" height="17" rx="4" fill="#162036"/>
-    <rect x="990" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="990" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="990" y="170" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="990" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="990" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
@@ -452,9 +452,9 @@
     <rect x="1074" y="128" width="17" height="17" rx="4" fill="#162036"/>
     <rect x="1074" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1074" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1074" y="191" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1074" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1074" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1074" y="233" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1074" y="233" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1074" y="254" width="17" height="17" rx="4" fill="#162036"/>
   </g>
   <g class="sem" style="animation-delay:0.658s">
@@ -463,15 +463,15 @@
     <rect x="1095" y="170" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="1095" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1095" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1095" y="233" width="17" height="17" rx="4" fill="#0E7490"/>
-    <rect x="1095" y="254" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1095" y="233" width="17" height="17" rx="4" fill="#0B4F5E"/>
+    <rect x="1095" y="254" width="17" height="17" rx="4" fill="#0B4F5E"/>
   </g>
   <g class="sem" style="animation-delay:0.672s">
     <rect x="1116" y="128" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1116" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="1116" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1116" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1116" y="212" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1116" y="212" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1116" y="233" width="17" height="17" rx="4" fill="#0E7490"/>
     <rect x="1116" y="254" width="17" height="17" rx="4" fill="#0B4F5E"/>
   </g>
@@ -486,16 +486,16 @@
   </g>
   <g class="sem" style="animation-delay:0.700s">
     <rect x="1158" y="128" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1158" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1158" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1158" y="170" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1158" y="191" width="17" height="17" rx="4" fill="#06B6D4"/>
-    <rect x="1158" y="212" width="17" height="17" rx="4" fill="#67E8F9"/>
+    <rect x="1158" y="212" width="17" height="17" rx="4" fill="#06B6D4"/>
     <rect x="1158" y="233" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1158" y="254" width="17" height="17" rx="4" fill="#0B4F5E"/>
   </g>
   <g class="sem" style="animation-delay:0.714s">
     <rect x="1179" y="128" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1179" y="149" width="17" height="17" rx="4" fill="#0E7490"/>
+    <rect x="1179" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1179" y="170" width="17" height="17" rx="4" fill="#06B6D4"/>
     <rect x="1179" y="191" width="17" height="17" rx="4" fill="#06B6D4"/>
     <rect x="1179" y="212" width="17" height="17" rx="4" fill="#67E8F9"/>
@@ -505,9 +505,10 @@
   <g class="sem" style="animation-delay:0.728s">
     <rect x="1200" y="128" width="17" height="17" rx="4" fill="#0B4F5E"/>
     <rect x="1200" y="149" width="17" height="17" rx="4" fill="#0B4F5E"/>
-    <rect x="1200" y="170" width="17" height="17" rx="4" fill="#06B6D4"/>
+    <rect x="1200" y="170" width="17" height="17" rx="4" fill="#67E8F9"/>
+    <rect x="1200" y="191" width="17" height="17" rx="4" fill="#0B4F5E"/>
   </g>
-  <rect class="mov" x="1198" y="168" width="21" height="21" rx="5" fill="none" stroke="#F8FAFC" stroke-width="1.5">
+  <rect class="mov" x="1198" y="189" width="21" height="21" rx="5" fill="none" stroke="#F8FAFC" stroke-width="1.5">
     <animate attributeName="stroke-opacity" values=".9;.1;.9" dur="2s" repeatCount="indefinite"/>
   </rect>
   <g class="sans" font-size="14" fill="#64748B">
